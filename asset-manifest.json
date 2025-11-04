@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/PHUK-arcade-redemption-stock/static/css/main.e6c13ad2.css",
+    "main.js": "/PHUK-arcade-redemption-stock/static/js/main.79185f59.js",
+    "static/js/453.7476f0ab.chunk.js": "/PHUK-arcade-redemption-stock/static/js/453.7476f0ab.chunk.js",
+    "index.html": "/PHUK-arcade-redemption-stock/index.html",
+    "main.e6c13ad2.css.map": "/PHUK-arcade-redemption-stock/static/css/main.e6c13ad2.css.map",
+    "main.79185f59.js.map": "/PHUK-arcade-redemption-stock/static/js/main.79185f59.js.map",
+    "453.7476f0ab.chunk.js.map": "/PHUK-arcade-redemption-stock/static/js/453.7476f0ab.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.79185f59.js"
+  ]
+}
